@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Ahmad | Portfolio</title>
+  <style>
+    /* ===== Global Reset ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #0f0f0f;
+      color: #eee;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    h1, h2 {
+      color: #ff9800;
+    }
+
+    /* ===== Header / Hero ===== */
+    header {
+      min-height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f") no-repeat center/cover;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #ff9800;
+      color: #0f0f0f;
+      font-weight: bold;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #e68900;
+      transform: scale(1.05);
+    }
+
+    /* ===== Navbar ===== */
+    nav {
+      background: #1a1a1a;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      text-align: center;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #eee;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff9800;
+    }
+
+    /* ===== Sections ===== */
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+      text-align: center;
+    }
+
+    /* ===== Grid (Skills, Education, Projects) ===== */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: #1f1f1f;
+      padding: 25px;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      background: #2a2a2a;
+    }
+
+    /* ===== Contact ===== */
+    .contact p {
+      margin: 10px 0;
+    }
+
+    footer {
+      background: #1a1a1a;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+      color: #aaa;
+    }
+
+    footer a {
+      color: #6e6428;
+    }
+
+    /* ===== Responsive Typography ===== */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      header p {
+        font-size: 1rem;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 10px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+
+      .btn {
+        padding: 10px 18px;
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>Muhammad Ahmad</h1>
+    <p>💻 Web Developer | 🎓 AI Graduate | 🚀 Freelancer</p>
+    <a href="#education" class="btn">Hire Me</a>
+  </header>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am Muhammad Ahmad, an Artificial Intelligence graduate with a strong passion for technology, freelancing, and web development.  
+      Over time, I have gained hands-on experience in <b>data annotation, lead generation, data entry, file conversion, and web research</b>,  
+      helping businesses organize and grow through smart digital solutions.  
+      Currently, I am sharpening my skills in <b>HTML, CSS, and Python</b> to create modern websites and animations.  
+      I enjoy turning ideas into real projects and am always open to new challenges that help me grow as a developer and freelancer. 🚀
+    </p>
+  </section>
+
+  <!-- Education -->
+<section id="education">
+  <h2>Education</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>🎓 The Islamia University of Bahawalpur</h3>
+      <p>Bachelor's in Artificial Intelligence (2022 - 2026)</p>
+      <p><b>CGPA:</b> 2.82 / 4.00 <b>(≈ 70.5%)</b></p>
+    </div>
+    <div class="card">
+      <h3>🏫 Govt. Associate College, Khairpur Tamewali</h3>
+      <p>Intermediate (F.Sc Pre-Engineering) Batch 2019 - 2021</p>
+      <p><b>Marks:</b> 579 / 1100 <b>(≈ 52.6%)</b></p>
+    </div>
+    <div class="card">
+      <h3>📘 Govt. Boys High School, Khairpur Tamewali</h3>
+      <p>Matriculation (Science Group) Batch 2017 - 2019</p>
+      <p><b>Marks:</b> 782 / 1100 <b>(≈ 71.1%)</b></p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="grid">
+      <div class="card">⚡ HTML & CSS</div>
+      <div class="card">⚡ Python & AI</div>
+      <div class="card">⚡ Git / GitHub</div>
+      <div class="card">⚡ Data Annotation</div>
+      <div class="card">⚡ Lead Generation</div>
+      <div class="card">⚡ Data Entry</div>
+      <div class="card">⚡ File Conversion</div>
+      <div class="card">⚡ Web Research</div>
+      <div class="card">⚡ Facebook Ads Expert</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="grid">
+      <div class="card">🍔 Food Website</div>
+      <div class="card">☁️ Bird & Cloud Animation</div>
+      <div class="card">📊 AI Mini Project</div>
+      <div class="card">📱 Personal Portfolio</div>
+    </div>
+  </section>
+
+   <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>📍 <a href="https://www.google.com/maps/place/Khairpur+Tamewali,+Bahawalpur" target="_blank">Khairpur Tamewali, Bahawalpur</a></p>
+    <p>📧 Email: <a href="mailto:ahmadlatif9626@gmail.com">ahmadlatif9626@gmail.com</a></p>
+    <p>📞 Phone: <a href="tel:+923069626515">0306-9626515</a></p>
+    <p>🔗 <a href="https://github.com/" target="_blank">GitHub</a> | <a href="https://pk.linkedin.com/in/muhammad-ahmad-105904267" target="_blank">LinkedIn</a></p>
+  </section>
+
+
+  <footer>
+    <p>Made with ❤️ by Muhammad Ahmad</p>
+  </footer>
+
+</body>
+</html>
